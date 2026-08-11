@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALOHA App | Turn Your Word-of-Mouth Into a Growth Machine</title>
+<meta name="description" content="Powered by ALOHA builds local businesses a referral-powered growth machine — more repeat and referred customers, on autopilot. No ads, no cold outreach, no new software to learn. $220/mo, no contracts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --purple:#9048F0;--purple-dk:#6E28D9;--ink:#2E3A48;--midnight:#161E26;
+  --ocean:#2F6BE6;--lagoon:#14B8A6;--sunset:#FF8A3D;
+  --bg:#fff;--bg-soft:#F7F5FD;--border:#ECE9F5;--muted:#6B7280;
+  --radius:18px;--radius-lg:28px;--maxw:1140px;
+  --shadow:0 14px 40px -16px rgba(110,40,217,.28);--shadow-lg:0 30px 70px -24px rgba(110,40,217,.4);
+  --fh:"Poppins",system-ui,sans-serif;--fb:"Nunito",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--fh);line-height:1.12;letter-spacing:-.02em;color:var(--midnight);font-weight:800}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+.eyebrow{font-family:var(--fh);font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--purple)}
+.lead{color:var(--muted);font-size:1.1rem;max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--fh);font-weight:700;font-size:1rem;padding:.95rem 1.6rem;border-radius:999px;border:2px solid transparent;cursor:pointer;transition:transform .18s cubic-bezier(.25,.46,.45,.94),box-shadow .18s,background .18s}
+.btn-primary{background:var(--purple);color:#fff;box-shadow:0 10px 24px -8px rgba(144,72,240,.55)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--purple-dk)}
+.btn-ghost{background:transparent;color:var(--midnight);border-color:var(--border)}
+.btn-ghost:hover{border-color:var(--purple);color:var(--purple);transform:translateY(-2px)}
+.btn-white{background:#fff;color:var(--purple)}
+.btn-white:hover{transform:translateY(-2px)}
+.btn-lg{padding:1.1rem 2rem;font-size:1.06rem}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.25s}
+.hd.sc{border-color:var(--border);box-shadow:0 6px 24px -16px rgba(110,40,217,.3)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.brand{font-family:var(--fh);font-weight:800;font-size:1.3rem;letter-spacing:-.01em;display:flex;align-items:center;gap:.5rem}
+.brand .a{background:linear-gradient(120deg,var(--purple),var(--ocean));-webkit-background-clip:text;background-clip:text;color:transparent}
+.brand .dot{width:9px;height:9px;border-radius:50%;background:var(--sunset)}
+.nav-links{display:flex;gap:2rem}
+.nav-links a{font-family:var(--fh);font-weight:600;font-size:.95rem;color:var(--ink);transition:.15s}
+.nav-links a:hover{color:var(--purple)}
+.menu{display:none;background:none;border:none;cursor:pointer;color:var(--midnight)}
+
+/* hero */
+.hero{background:radial-gradient(120% 120% at 80% 0%,#F3ECFF 0%,#fff 55%);overflow:hidden;padding:80px 0 88px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5vw,3.7rem);margin:1rem 0 1.1rem}
+.hero h1 .g{background:linear-gradient(120deg,var(--purple),var(--sunset));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:1.2rem;color:var(--muted);max-width:52ch;margin-bottom:2rem}
+.hero-cta{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.hero-trust{font-family:var(--fh);font-weight:600;font-size:.9rem;color:var(--muted);display:flex;gap:1.2rem;flex-wrap:wrap}
+.hero-trust span{display:flex;align-items:center;gap:.4rem}
+.hero-trust svg{color:var(--lagoon)}
+/* phone mockup */
+.mock{background:linear-gradient(160deg,var(--purple),var(--purple-dk));border-radius:var(--radius-lg);padding:26px;box-shadow:var(--shadow-lg);position:relative}
+.mock::before{content:"";position:absolute;inset:0;border-radius:var(--radius-lg);background:radial-gradient(60% 50% at 100% 0%,rgba(255,138,61,.35),transparent 70%)}
+.mock h4{color:#fff;font-size:1rem;margin-bottom:16px;position:relative;display:flex;align-items:center;gap:.5rem}
+.mock h4 .live{width:8px;height:8px;border-radius:50%;background:#7DF3C4;box-shadow:0 0 0 0 rgba(125,243,196,.6);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(125,243,196,.5)}70%{box-shadow:0 0 0 9px rgba(125,243,196,0)}100%{box-shadow:0 0 0 0 rgba(125,243,196,0)}}
+.chip{background:rgba(255,255,255,.97);border-radius:14px;padding:14px 16px;margin-bottom:12px;display:flex;gap:.8rem;align-items:flex-start;position:relative;box-shadow:0 8px 20px -12px rgba(0,0,0,.3)}
+.chip .ic{width:38px;height:38px;border-radius:10px;flex:none;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.chip .t{font-family:var(--fb)}
+.chip .t b{font-family:var(--fh);font-weight:700;font-size:.92rem;color:var(--midnight);display:block}
+.chip .t small{color:var(--muted);font-size:.82rem}
+
+/* logos strip */
+.strip{background:var(--bg-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:28px 0}
+.strip .row{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;text-align:center}
+.strip .st{flex:1;min-width:150px}
+.strip .n{font-family:var(--fh);font-weight:800;font-size:1.7rem;color:var(--purple);line-height:1}
+.strip .l{font-size:.86rem;color:var(--muted);margin-top:.3rem;font-weight:700}
+
+/* problem */
+.prob{text-align:center}
+.prob h2{font-size:clamp(1.9rem,3.6vw,2.7rem);max-width:16ch;margin:.6rem auto 1rem}
+.prob .big{font-family:var(--fh);font-weight:800;color:var(--purple)}
+
+/* sec head */
+.sh{max-width:640px;margin:0 auto 54px;text-align:center}
+.sh h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin:.6rem 0 .8rem}
+
+/* features */
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.feat{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:28px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.feat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#E0D6FA}
+.feat .ic{width:50px;height:50px;border-radius:13px;display:flex;align-items:center;justify-content:center;color:#fff;margin-bottom:16px;font-size:1.3rem}
+.feat h3{font-size:1.18rem;margin-bottom:.4rem}
+.feat p{color:var(--muted);font-size:.96rem}
+.feat.hi{background:linear-gradient(160deg,var(--purple),var(--purple-dk));border-color:transparent}
+.feat.hi h3,.feat.hi p{color:#fff}.feat.hi p{color:#EADDFB}
+.feat.hi .ic{background:rgba(255,255,255,.2)}
+.tag{display:inline-block;font-family:var(--fh);font-weight:700;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.2);color:#fff;padding:.25rem .6rem;border-radius:999px;margin-bottom:12px}
+
+/* how */
+.how{background:var(--midnight);color:#fff}
+.how h2,.how .sh h2{color:#fff}
+.how .sh .lead{color:#A6B0BD}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:30px}
+.step .n{font-family:var(--fh);font-weight:800;font-size:1.1rem;color:#fff;background:linear-gradient(135deg,var(--purple),var(--ocean));width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.step h3{color:#fff;font-size:1.2rem;margin-bottom:.5rem}
+.step p{color:#A6B0BD;font-size:.96rem}
+
+/* coexist */
+.coexist{background:var(--bg-soft);text-align:center}
+.coexist h2{font-size:clamp(1.7rem,3.2vw,2.3rem);max-width:20ch;margin:.5rem auto .9rem}
+.coexist .tools{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+.coexist .tools span{font-family:var(--fh);font-weight:700;color:var(--ink);background:#fff;border:1px solid var(--border);padding:.55rem 1.1rem;border-radius:999px;font-size:.92rem}
+
+/* pricing */
+.price-card{max-width:520px;margin:0 auto;background:#fff;border:2px solid var(--purple);border-radius:var(--radius-lg);padding:40px;box-shadow:var(--shadow-lg);text-align:center;position:relative;overflow:hidden}
+.price-card::before{content:"";position:absolute;top:-70px;right:-70px;width:200px;height:200px;background:radial-gradient(circle,rgba(144,72,240,.15),transparent 70%)}
+.price-card .amt{font-family:var(--fh);font-weight:800;font-size:3.4rem;color:var(--midnight);line-height:1;position:relative}
+.price-card .amt small{font-size:1rem;color:var(--muted);font-weight:600}
+.price-card .alt{color:var(--muted);font-weight:700;font-family:var(--fh);margin:.4rem 0 1.2rem}
+.price-list{list-style:none;text-align:left;display:grid;gap:11px;margin:1.6rem 0}
+.price-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.98rem}
+.price-list .ck{color:var(--lagoon);flex:none;margin-top:3px}
+.anchor{margin-top:1.4rem;color:var(--muted);font-size:.92rem;font-weight:700;font-family:var(--fh)}
+.anchor s{color:#B6270F;opacity:.8}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rc{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:26px}
+.rc .stars{color:var(--sunset);margin-bottom:.7rem}
+.rc p{font-size:.98rem;margin-bottom:1rem}
+.rc .who{font-family:var(--fh);font-weight:700;font-size:.9rem}
+.rc .who small{display:block;color:var(--muted);font-weight:600}
+.note{text-align:center;color:var(--muted);font-size:.85rem;margin-top:24px}
+
+/* who */
+.who-tags{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:8px}
+.who-tags span{font-family:var(--fh);font-weight:700;color:var(--purple);background:var(--bg-soft);border:1px solid var(--border);padding:.6rem 1.15rem;border-radius:999px;font-size:.95rem}
+
+/* faq */
+.faq-wrap{max-width:760px;margin:0 auto;display:grid;gap:14px}
+.faq{border:1px solid var(--border);border-radius:var(--radius);padding:22px 26px;background:#fff}
+.faq h4{font-size:1.05rem;margin-bottom:.4rem;display:flex;gap:.5rem;align-items:center}
+.faq h4::before{content:"🤙";font-size:.95rem}
+.faq p{color:var(--muted);font-size:.96rem}
+
+/* cta band */
+.cta{background:linear-gradient(135deg,var(--purple),var(--purple-dk));color:#fff;text-align:center;border-radius:0}
+.cta h2{color:#fff;font-size:clamp(2rem,4vw,2.8rem);margin-bottom:.7rem}
+.cta p{color:#EADDFB;font-size:1.15rem;margin-bottom:1.8rem;max-width:46ch;margin-left:auto;margin-right:auto}
+
+/* footer */
+.ft{background:var(--midnight);color:#9BA6B3;padding:60px 0 28px}
+.ft-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px}
+.ft h4{color:#fff;font-size:1rem;margin-bottom:1rem}
+.ft a{color:#9BA6B3;display:block;padding:.26rem 0;font-size:.94rem}
+.ft a:hover{color:#fff}
+.ft .fb{font-family:var(--fh);font-weight:800;font-size:1.3rem;color:#fff;margin-bottom:.7rem}
+.ft .fb .a{color:var(--purple)}
+.ft .blurb{font-size:.92rem;max-width:32ch}
+.ft-bot{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.85rem;color:#7A8593}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s cubic-bezier(.25,.46,.45,.94)}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .feat-grid,.steps,.rev-grid{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+  section{padding:60px 0}
+  .nav-links{display:none}.menu{display:flex}
+  .strip .st{min-width:44%}
+  .ft-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="hd" id="hd">
+  <div class="container nav">
+    <a class="brand" href="#"><span class="a">ALOHA</span><span class="dot"></span></a>
+    <nav class="nav-links">
+      <a href="#how">How It Works</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#results">Results</a>
+    </nav>
+    <a class="btn btn-primary" href="#book">Book a Demo</a>
+    <button class="menu" aria-label="menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Powered by ALOHA · Built for local business</span>
+      <h1>Your best customers are already your <span class="g">best salespeople.</span></h1>
+      <p>We build your business a referral-powered growth machine — more repeat and referred customers, on autopilot. No ads. No cold outreach. No new software to learn.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="#book">Book a 20-min demo</a>
+        <a class="btn btn-ghost btn-lg" href="#how">See how it works ↓</a>
+      </div>
+      <div class="hero-trust">
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> No contracts</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Keep your website free</span>
+        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg> Works with your current tools</span>
+      </div>
+    </div>
+    <div class="mock reveal">
+      <h4><span class="live"></span> Your ALOHA machine — working</h4>
+      <div class="chip"><div class="ic" style="background:#FFE7D6">🤙</div><div class="t"><b>Frank referred a new customer</b><small>$50 credit added · referral #38 this month</small></div></div>
+      <div class="chip"><div class="ic" style="background:#E9E1FE">⚡</div><div class="t"><b>New lead replied in 42 seconds</b><small>Speed-to-Lead · booked for Thursday</small></div></div>
+      <div class="chip"><div class="ic" style="background:#FFF3D6">⭐</div><div class="t"><b>New 5-star review from Maria</b><small>Review Engine · posted to Google</small></div></div>
+      <div class="chip"><div class="ic" style="background:#D8F5EE">📅</div><div class="t"><b>3 customers booked from your promo</b><small>Holiday Autopilot · Mother's Day</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="container row">
+    <div class="st"><div class="n">&lt;60s</div><div class="l">Every lead answered</div></div>
+    <div class="st"><div class="n">$220/mo</div><div class="l">No contracts</div></div>
+    <div class="st"><div class="n">7–10 days</div><div class="l">To launch</div></div>
+    <div class="st"><div class="n">1</div><div class="l">System, not 10 tools</div></div>
+    <div class="st"><div class="n">Aloha</div><div class="l">Community-backed traffic</div></div>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section class="prob">
+  <div class="container">
+    <span class="eyebrow">The real problem</span>
+    <h2>You already know where your best customers come from.</h2>
+    <p class="lead" style="margin:0 auto 1rem">It's <span class="big">word of mouth.</span> The problem? You've got no system for it. Referrals happen by accident. Leads slip through when you're busy. Reviews only show up when you beg. Meanwhile ads feel risky and cold outreach feels gross.</p>
+    <p class="lead" style="margin:0 auto"><strong>There's a better way — turn the word-of-mouth you already earn into a machine that runs itself.</strong></p>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="container">
+    <div class="sh"><span class="eyebrow">The Stack</span><h2>One machine. Every growth lever.</h2><p class="lead" style="margin:0 auto">Named, done-for-you systems that work together — you never touch the tech.</p></div>
+    <div class="feat-grid">
+      <div class="feat hi reveal"><span class="tag">The Engine</span><div class="ic">🤙</div><h3>The Referral Engine</h3><p>Turns every happy customer into new, pre-trusted business — perfect-moment asks, one-tap sharing, rewards handled for you.</p></div>
+      <div class="feat reveal"><div class="ic" style="background:var(--ocean)">⚡</div><h3>Speed-to-Lead</h3><p>Every new lead gets a warm reply in under 60 seconds, 24/7 — so you never lose one to a slow response.</p></div>
+      <div class="feat reveal"><div class="ic" style="background:var(--sunset)">⭐</div><h3>5-Star Review Engine</h3><p>Routes happy customers straight to Google and quietly catches unhappy ones before they ever post.</p></div>
+      <div class="feat reveal"><div class="ic" style="background:var(--lagoon)">📞</div><h3>Missed-Call Text-Back</h3><p>On a job and can't pick up? They get an instant text — the lead doesn't walk to your competitor.</p></div>
+      <div class="feat reveal"><div class="ic" style="background:var(--purple)">📅</div><h3>Holiday Autopilot</h3><p>Rotating promos that bring past customers back on every holiday — without you lifting a finger.</p></div>
+      <div class="feat reveal"><div class="ic" style="background:linear-gradient(135deg,var(--sunset),var(--purple))">🌺</div><h3>Community Traffic</h3><p>We send you real local customers from the Aloha community — the growth channel a plain software reseller simply can't offer.</p></div>
+    </div>
+    <p class="note">Plus a fast, built-to-convert <strong>website, done for you</strong> — yours to keep, free, even if you ever leave.</p>
+  </div>
+</section>
+
+<!-- HOW -->
+<section class="how" id="how">
+  <div class="container">
+    <div class="sh"><span class="eyebrow">How It Works</span><h2>Live in about a week. Then it runs.</h2><p class="lead" style="margin:0 auto">Twenty minutes of your time. We handle the rest.</p></div>
+    <div class="steps">
+      <div class="step reveal"><div class="n">1</div><h3>Book a 20-min demo</h3><p>We'll show you a site and machine built for <em>your</em> business — live, before you spend a dollar.</p></div>
+      <div class="step reveal"><div class="n">2</div><h3>We build it</h3><p>Your website + the full machine, ready in 7–10 days. No forms to fill, no software to learn.</p></div>
+      <div class="step reveal"><div class="n">3</div><h3>Launch &amp; train</h3><p>We flip it on, walk you through it, and it starts working. You get back to running your business.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COEXIST -->
+<section class="coexist">
+  <div class="container">
+    <span class="eyebrow">No rip-and-replace</span>
+    <h2>Already on Vagaro, Square, or Jobber? Keep them.</h2>
+    <p class="lead" style="margin:0 auto">ALOHA adds the growth engine <strong>on top</strong> of the tools you already use — nothing gets ripped out, nothing breaks, no painful cutover.</p>
+    <div class="tools"><span>Vagaro</span><span>Square</span><span>Jobber</span><span>Toast</span><span>Housecall Pro</span><span>Mindbody</span><span>+ more</span></div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="container">
+    <div class="sh"><span class="eyebrow">Simple Pricing</span><h2>One plan. No games.</h2></div>
+    <div class="price-card reveal">
+      <div class="amt">$220<small>/mo</small></div>
+      <div class="alt">or $2,200/year — two months free</div>
+      <ul class="price-list">
+        <li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span> Done-for-you website (yours to keep)</li>
+        <li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span> The Referral Engine</li>
+        <li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span> Speed-to-Lead + Missed-Call Text-Back</li>
+        <li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span> 5-Star Review Engine</li>
+        <li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span> Holiday Autopilot + Community Traffic</li>
+        <li><span class="ck"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6 9 17l-5-5"/></svg></span> We build it, run it, and support it</li>
+      </ul>
+      <a class="btn btn-primary btn-lg" href="#book" style="width:100%;justify-content:center">Book Your Demo</a>
+      <div class="anchor">Agencies charge <s>$1,500–$5,000/mo</s> for less. No contracts — cancel anytime, keep the website.</div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results" style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="sh"><span class="eyebrow">Results</span><h2>Local businesses, more customers.</h2></div>
+    <div class="rev-grid">
+      <div class="rc reveal"><div class="stars">★★★★★</div><p>"The referral thing alone paid for it. Customers I already had started sending me their friends — and I didn't have to do a thing."</p><div class="who">Owner<small>Med-Spa</small></div></div>
+      <div class="rc reveal"><div class="stars">★★★★★</div><p>"We used to lose leads when we were slammed. Now everyone gets a text back in seconds. Booked more in a month than the quarter before."</p><div class="who">Owner<small>Home Services</small></div></div>
+      <div class="rc reveal"><div class="stars">★★★★★</div><p>"They kept my Square, built the site, and turned everything on. Twenty minutes of my time and it just runs."</p><div class="who">Owner<small>Salon</small></div></div>
+    </div>
+    <p class="note">Sample testimonials — replace with real client results before launch.</p>
+  </div>
+</section>
+
+<!-- WHO -->
+<section>
+  <div class="container">
+    <div class="sh" style="margin-bottom:26px"><span class="eyebrow">Who It's For</span><h2>Built for in-person, local business.</h2></div>
+    <div class="who-tags">
+      <span>Salons &amp; Spas</span><span>Med-Spas</span><span>Restaurants</span><span>Fitness &amp; Studios</span><span>Home Services</span><span>Auto</span><span>Contractors</span><span>Med &amp; Dental</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="sh"><span class="eyebrow">Questions</span><h2>The stuff everyone asks.</h2></div>
+    <div class="faq-wrap">
+      <div class="faq reveal"><h4>Do I need to be technical?</h4><p>No. We build it, run it, and support it. You'll never touch the tech — that's the whole point.</p></div>
+      <div class="faq reveal"><h4>What if I already have a website?</h4><p>We build you a better one, free — and it's yours to keep even if you ever cancel.</p></div>
+      <div class="faq reveal"><h4>Do I have to switch off my current tools?</h4><p>Never. ALOHA adds on top of Vagaro, Square, Jobber, Toast and more. Nothing gets ripped out.</p></div>
+      <div class="faq reveal"><h4>Are there contracts?</h4><p>None. Cancel anytime, keep the website. We earn your business every month.</p></div>
+      <div class="faq reveal"><h4>How long until it's live?</h4><p>7–10 days from your demo. Then it runs on its own.</p></div>
+      <div class="faq reveal"><h4>What does it cost?</h4><p>$220/mo, or $2,200/year (two months free). Everything included.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="book">
+  <div class="container">
+    <h2>Put your word-of-mouth to work.</h2>
+    <p>Book a 20-minute demo and we'll show you a machine built for your business — live, no pressure, no commitment.</p>
+    <a class="btn btn-white btn-lg" href="#book">Book Your 20-min Demo</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ft">
+  <div class="container">
+    <div class="ft-grid">
+      <div>
+        <div class="fb"><span class="a">ALOHA</span> App</div>
+        <p class="blurb">The referral-powered growth machine for local business. Powered by ALOHA.</p>
+      </div>
+      <div><h4>Product</h4><a href="#features">Features</a><a href="#how">How It Works</a><a href="#pricing">Pricing</a><a href="#results">Results</a></div>
+      <div><h4>Company</h4><a href="#">About</a><a href="#">Community</a><a href="#">Contact</a><a href="#book">Book a Demo</a></div>
+      <div><h4>Community</h4><a href="#">My Aloha Town</a><a href="#">The Aloha Directory</a><a href="#">Partner Program</a></div>
+    </div>
+    <div class="ft-bot">
+      <span>© 2026 Powered by ALOHA · Built for local business</span>
+      <span>In partnership with the Aloha community 🌺</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const hd=document.getElementById('hd');
+  addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>20));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
