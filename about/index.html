@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Powered by ALOHA — Built by Local Business People</title>
+<meta name="description" content="Powered by ALOHA helps local businesses grow past the word-of-mouth ceiling. Built on ohana values: relationships first, we carry the load, and genuine care in everything we do.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="hd" id="hd"><div class="container nav">
+  <a class="brand" href="../"><span class="a">ALOHA</span><span class="dot"></span></a>
+  <nav class="nav-links"><a href="../features/">Features</a><a href="../pricing/">Pricing</a><a href="../community/">Community</a><a href="../about/" class="on">About</a></nav>
+  <a class="btn btn-primary" href="../book/">Book a Demo</a>
+</div></header>
+
+<section class="subhero">
+  <div class="container">
+    <span class="eyebrow">Our Story</span>
+    <h1>Built by local business people, <span class="g">for local business.</span></h1>
+    <p>We've lived the constraint you're living. Powered by ALOHA exists to fix it — with systems, not more work.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container story">
+    <p class="big">Every local business hits the same ceiling: you grow on word of mouth until you run out of it.</p>
+    <p>Referrals get you off the ground — but they happen by accident, and eventually your own network taps out. Growing past that usually means the two things owners hate most: burning money on ads that may not work, or cold outreach that feels gross and off-brand. So most businesses just… plateau.</p>
+    <h2>We built the third option.</h2>
+    <p>ALOHA turns the word-of-mouth you already earn into a system — one that asks for referrals at the right moment, answers every lead in seconds, earns you 5-star reviews, and brings past customers back all year. Then we go further than any software can: we put a real community behind you, sending local customers your way.</p>
+    <p>It's the growth playbook the best local businesses run — done for you, for a fraction of an agency, with no contract and no software to learn.</p>
+    <h2>Why "Aloha"</h2>
+    <p>Aloha isn't a theme for us — it's how we work. We treat your business like our own ʻohana, we carry the technical load so you don't have to, and we're genuinely rooting for you to win. When your community grows, we grow. That's the whole idea.</p>
+
+    <div class="values-grid">
+      <div class="feat reveal"><div class="ic" style="background:var(--purple)">🤝</div><h3>ʻOhana</h3><p>Relationships first. Your customers — and you — are treated like family.</p></div>
+      <div class="feat reveal"><div class="ic" style="background:var(--ocean)">💪</div><h3>Kuleana</h3><p>We carry the responsibility. We build it, run it, and support it — so you don't touch the tech.</p></div>
+      <div class="feat reveal"><div class="ic" style="background:var(--sunset)">🌺</div><h3>Aloha</h3><p>Genuine care in the work and a real community that has your back.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Let's grow your business the Aloha way.</h2>
+    <p>Twenty minutes, a machine built for you, zero pressure.</p>
+    <a class="btn btn-white btn-lg" href="../book/">Book Your Demo</a>
+  </div>
+</section>
+
+<footer class="ft"><div class="container">
+  <div class="ft-grid">
+    <div><div class="fb"><span class="a">ALOHA</span> App</div><p class="blurb">The referral-powered growth machine for local business. Powered by ALOHA.</p></div>
+    <div><h4>Product</h4><a href="../features/">Features</a><a href="../#how">How It Works</a><a href="../pricing/">Pricing</a><a href="../#results">Results</a></div>
+    <div><h4>Company</h4><a href="../about/">About</a><a href="../community/">Community</a><a href="../book/">Contact</a><a href="../book/">Book a Demo</a></div>
+    <div><h4>Community</h4><a href="../community/">My Aloha Town</a><a href="../community/">The Aloha Directory</a><a href="../community/">Partner Program</a></div>
+  </div>
+  <div class="ft-bot"><span>© 2026 Powered by ALOHA · Built for local business</span><span>In partnership with the Aloha community 🌺</span></div>
+</div></footer>
+
+<script>
+const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>20));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>

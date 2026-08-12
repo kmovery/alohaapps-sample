@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book a Demo | ALOHA App — See It Built for Your Business</title>
+<meta name="description" content="Book a free 20-minute demo. We'll show you a website and growth machine built for your business — live, no pressure, no commitment.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<header class="hd" id="hd"><div class="container nav">
+  <a class="brand" href="../"><span class="a">ALOHA</span><span class="dot"></span></a>
+  <nav class="nav-links"><a href="../features/">Features</a><a href="../pricing/">Pricing</a><a href="../community/">Community</a><a href="../about/">About</a></nav>
+  <a class="btn btn-primary" href="../book/">Book a Demo</a>
+</div></header>
+
+<section class="subhero" style="padding-bottom:40px">
+  <div class="container">
+    <span class="eyebrow">20 Minutes · No Pressure</span>
+    <h1>See it built for <span class="g">your business.</span></h1>
+    <p>Book a free 20-minute demo. We'll show you a site and machine set up for your business — live. If it's a fit, we build it. If not, no hard feelings.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="container book-grid">
+    <div class="reveal">
+      <span class="eyebrow">What to expect</span>
+      <h2 style="font-size:1.7rem;margin:.5rem 0 1.4rem">Twenty minutes, that's it.</h2>
+      <ul class="expect">
+        <li><span class="en">1</span><div><h4>We show you, live</h4><p>A website and growth machine set up for your business — not a slide deck, the real thing.</p></div></li>
+        <li><span class="en">2</span><div><h4>You ask anything</h4><p>Pricing, how it works with your current tools, timelines. Straight answers, no pitch.</p></div></li>
+        <li><span class="en">3</span><div><h4>You decide</h4><p>Like it? We build it in 7–10 days. Not for you? We part as friends. No contract either way.</p></div></li>
+      </ul>
+      <div style="margin-top:1.6rem;padding:16px 18px;background:var(--bg-soft);border-radius:14px;font-family:var(--fh);font-weight:600;color:var(--ink)">
+        Prefer to talk now? Call <a href="tel:+10000000000" style="color:var(--purple)">(000) 000-0000</a>
+      </div>
+    </div>
+
+    <div class="book-embed reveal">
+      <div style="font-size:2.4rem">📅</div>
+      <h3 style="font-size:1.25rem">Pick a time that works</h3>
+      <p style="color:var(--muted);max-width:32ch">Your booking calendar embeds here — connect a Calendar (GHL / Calendly) and demos land straight in your pipeline.</p>
+      <a class="btn btn-primary btn-lg" href="#">Grab a Demo Slot</a>
+      <p style="color:var(--muted);font-size:.82rem">Placeholder — wire to your real booking calendar.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="sh"><span class="eyebrow">Quick answers</span><h2>Before you book.</h2></div>
+    <div class="faq-wrap">
+      <div class="faq reveal"><h4>Is the demo really free?</h4><p>Completely. Twenty minutes, no commitment, no card required.</p></div>
+      <div class="faq reveal"><h4>Do I need to prepare anything?</h4><p>Nope. Just show up — we'll have a version built for your business ready to look at.</p></div>
+      <div class="faq reveal"><h4>Will you try to hard-sell me?</h4><p>That's not the Aloha way. We show you the value; you decide on your own time.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="ft"><div class="container">
+  <div class="ft-grid">
+    <div><div class="fb"><span class="a">ALOHA</span> App</div><p class="blurb">The referral-powered growth machine for local business. Powered by ALOHA.</p></div>
+    <div><h4>Product</h4><a href="../features/">Features</a><a href="../#how">How It Works</a><a href="../pricing/">Pricing</a><a href="../#results">Results</a></div>
+    <div><h4>Company</h4><a href="../about/">About</a><a href="../community/">Community</a><a href="../book/">Contact</a><a href="../book/">Book a Demo</a></div>
+    <div><h4>Community</h4><a href="../community/">My Aloha Town</a><a href="../community/">The Aloha Directory</a><a href="../community/">Partner Program</a></div>
+  </div>
+  <div class="ft-bot"><span>© 2026 Powered by ALOHA · Built for local business</span><span>In partnership with the Aloha community 🌺</span></div>
+</div></footer>
+
+<script>
+const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('sc',scrollY>20));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body></html>
